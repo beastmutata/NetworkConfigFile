@@ -1,0 +1,17 @@
+// BIND9 global options for the NewLine Research DNS server (ns1.research.newline.com)
+
+acl labnets {
+    127.0.0.1;
+    192.168.10.0/24;   // IT Services
+    192.168.20.0/24;   // Research
+    192.168.30.0/24;   // Web Development
+};
+
+options {
+    directory "/var/cache/bind";
+    listen-on { any; };
+    listen-on-v6 { none; };
+    allow-query { labnets; };
+    recursion no;
+    dnssec-validation no;
+};

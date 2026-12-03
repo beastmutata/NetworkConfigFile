@@ -1,0 +1,6 @@
+// Zones served by the NewLine Research DNS server
+
+zone "newline.com" {
+    type master;
+    file "/etc/bind/db.newline.com";
+};
