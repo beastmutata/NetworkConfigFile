@@ -1,0 +1,13 @@
+; BIND9 reverse data file for 10.168.192.in-addr.arpa
+$TTL 86400
+@       IN  SOA ns1.research.newline.com. admin.newline.com. (
+                1          ; Serial
+                604800     ; Refresh
+                86400      ; Retry
+                2419200    ; Expire
+                86400 )    ; Negative Cache TTL
+
+        IN  NS  ns1.research.newline.com.
+
+1       IN  PTR router.it.newline.com.
+2       IN  PTR dhcp.it.newline.com.
